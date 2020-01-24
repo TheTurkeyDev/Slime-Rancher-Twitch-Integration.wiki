@@ -40,7 +40,7 @@ Example:
 ```
 
 ### Inventory Bomb
-Drops all items out of the players inventory and puts it in the world
+Drops all items out of the players inventory and puts it in the world.
 
 Example:
 ```
@@ -66,7 +66,7 @@ Example:
 ```
 
 ### Push
-Pushes the player around
+Pushes the player around.
 ```
 {
     "type": "push",
