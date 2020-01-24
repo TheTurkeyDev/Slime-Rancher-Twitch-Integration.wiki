@@ -82,3 +82,13 @@ Example:
     "forceMax": 0.3,
 }
 ```
+
+### Shoot Gun
+Shoots the players gun.
+
+Example:
+```
+{
+    "type": "shoot"
+}
+```
