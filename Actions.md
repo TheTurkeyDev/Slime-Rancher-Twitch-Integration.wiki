@@ -49,16 +49,36 @@ Example:
 }
 ```
 
-### Give Money
-Gives the player some amount of money
+### Adjust Money
+Gives or takes some amount of money from the player.
 ```
 {
-    "type": "give_money",
+    "type": "adjust_money",
+    "amount": (The amount of money to give or take. Less than 0 = take, Grater than 0 = Give; Integer; Default:0)
 }
 ```
 Example:
 ```
 {
-    "type": "give_money"
+    "type": "adjust_money",
+    "amount": 100
+}
+```
+
+### Push
+Pushes the player around
+```
+{
+    "type": "push",
+    "forceMin": (The minimum amount of force to push the player with. Start with around 0.1; Float; Default:0),
+    "forceMax": (The maximum amount of force to push the player with. Start with around 0.3; Float; Default:0)
+}
+```
+Example:
+```
+{
+    "type": "push",
+    "forceMin": 0.1,
+    "forceMax": 0.3,
 }
 ```
