@@ -9,7 +9,7 @@ Below are all of the actions that you can add to your Events.txt file. All of th
 * [Push](#push)
 * [Shoot Gun](#shoot-gun)
 
-### Spawn Objects
+## Spawn Objects
 Spawns the given object in the world at the players location. [List of ID's](https://github.com/Turkey2349/Slime-Rancher-Twitch-Integration/blob/master/Game%20Dumps/objects.txt)
 ```
 {
@@ -27,7 +27,7 @@ Example:
 }
 ```
 
-### Downgrade Plot
+## Downgrade Plot
 Removes High Walls upgrade, Air Net upgrade, and Solar Shield upgrade from a random set amount of plots.
 ```
 {
@@ -47,7 +47,7 @@ Example:
 }
 ```
 
-### Inventory Bomb
+## Inventory Bomb
 Drops all items out of the players inventory and puts it in the world.
 
 Example:
@@ -57,7 +57,7 @@ Example:
 }
 ```
 
-### Adjust Money
+## Adjust Money
 Gives or takes some amount of money from the player.
 ```
 {
@@ -73,7 +73,7 @@ Example:
 }
 ```
 
-### Push
+## Push
 Pushes the player around.
 ```
 {
@@ -91,7 +91,7 @@ Example:
 }
 ```
 
-### Shoot Gun
+## Shoot Gun
 Shoots the players gun.
 
 Example:
