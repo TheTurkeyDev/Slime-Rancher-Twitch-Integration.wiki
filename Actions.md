@@ -13,7 +13,9 @@ Below are all of the actions that you can add to your Events.txt file. All of th
 Spawns the given object in the world at the players location. [List of ID's](https://github.com/Turkey2349/Slime-Rancher-Twitch-Integration/blob/master/Game%20Dumps/objects.txt)
 
 **type**: spawn_object
+
 **objectId**: (ID of the object spawn; Integer; Default:0)
+
 **count**: (number of objects to spawn; Integer; Default:1)
 
 Example:
@@ -29,8 +31,11 @@ Example:
 Removes High Walls upgrade, Air Net upgrade, and Solar Shield upgrade from a random set amount of plots.
 
 **type**: downgrade_plot
+
 **duration**: (length in seconds until the plot is reset to it's initial state from before the action; Integer; Default:10)
+
 **numberOfPlots**: (number of plots that will be randomly chosen to be affected; Integer; Default:1)
+
 **removeAllWalls**: (Set to true if you would like the action to remove all walls. false if you would like for the default single high walls to remain; Boolean; Default:true)
 
 Example:
@@ -55,10 +60,11 @@ Example:
 
 ## Adjust Money
 Gives or takes some amount of money from the player.
-```
+
 **type**: adjust_money
+
 **amount**: (The amount of money to give or take. Less than 0 = take, Grater than 0 = Give; Integer; Default:0)
-```
+
 Example:
 ```
 {
@@ -69,11 +75,13 @@ Example:
 
 ## Push
 Pushes the player around.
-```
+
 **type**: push
+
 **forceMin**: (The minimum amount of force to push the player with. Start with around 0.1; Float; Default:0)
+
 **forceMax**: (The maximum amount of force to push the player with. Start with around 0.3; Float; Default:0)
-```
+
 Example:
 ```
 {
