@@ -2,7 +2,12 @@
 Below are all of the actions that you can add to your Events.txt file. All of the code examples are excerpts from inside the actions list. Any time you see parentheses, they contain a comment/ description of what you should replace them with.
 
 ## Table Of Contents
-* [Spawn Objects](#Spawn_Objects)
+* [Spawn Objects](#spawn-objects)
+* [Downgrade Plot](#downgrade-plot)
+* [Inventory Bomb](#inventory-bomb)
+* [Adjust Money](#adjust-money)
+* [Push](#push)
+* [Shoot Gun](#shoot-gun)
 
 ### Spawn Objects
 Spawns the given object in the world at the players location. [List of ID's](https://github.com/Turkey2349/Slime-Rancher-Twitch-Integration/blob/master/Game%20Dumps/objects.txt)
