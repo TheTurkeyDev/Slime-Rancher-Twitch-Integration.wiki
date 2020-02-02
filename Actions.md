@@ -8,6 +8,8 @@ Below are all of the actions that you can add to your Events.txt file. All of th
 * [Adjust Money](#adjust-money)
 * [Push](#push)
 * [Shoot Gun](#shoot-gun)
+* [Day Night Toggle](#day-night-toggle)
+* [Stat Edit](#stat-edit)
 
 ## Spawn Objects
 Spawns the given object in the world at the players location. [List of ID's](https://github.com/Turkey2349/Slime-Rancher-Twitch-Integration/blob/master/Game%20Dumps/objects.txt)
@@ -90,5 +92,33 @@ Example:
 ```
 {
     "type": "shoot"
+}
+```
+
+## Day Night Toggle
+Toggles the day night cycle. Day becomes night, night becomes day.
+
+Example:
+```
+{
+    "type": "day_night_toggle"
+}
+```
+
+## Stat Edit
+Edits various play stats about the player.
+
+* **type**: stat_edit
+* **stat**: (The player stat to edit; string; Default:health; Valid Options: "helath", "energy", "rads")
+* **action**: (The action to preform to edit the stat; string; Default:"set"; Valid Options: "add", "sub", "set", "max"; Note max does not work for Rads)
+* **amount**: (The amount of change to apply. I.e an action of add with stat of health and amount of 5 will add 5 health to the player; int; Default:1)
+
+Example:
+```
+{
+    "type": "stat_edit",
+    "stat": "health",
+    "action": "add",
+    "amount": 5
 }
 ```
